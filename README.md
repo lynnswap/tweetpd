@@ -24,8 +24,8 @@
 
 ---
 
-## 🔒 プライバシーポリシー <sup>[全文を読む ›](docs/privacy-policy.md)</sup>
-英語版は [Privacy Policy (EN)](docs/privacy-policy_en.md) をご覧ください。
+## 🔒 プライバシーポリシー <sup>[全文を読む ›](https://tweetpd.com/documentation/pdapps/tweetpdprivacypolicy/)</sup>
+英語版は [Privacy Policy (EN)](https://tweetpd.com/documentation/pdapps/tweetpdprivacypolicyenglish/) をご覧ください。
 
 ---
 
@@ -33,7 +33,7 @@
 
 | 種別 | 連絡先 |
 |------|--------|
-| サポートメール | lindens.05-jingle@icloud.com |
+| サポートメール | support@tweetpd.com |
 | Discord | <https://discord.gg/QMeymkjjsD> |
 | 公式アカウント | [@tweetpd_lynn](https://x.com/tweetpd_lynn) |
 | 開発者 | [@lynnswap](https://github.com/lynnswap) |
